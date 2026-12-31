@@ -1,0 +1,202 @@
+/* 全体の基本設定（画面中央に配置・読みやすいフォント） */
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; /* 典礼や祈りに合う明朝体ベース */
+  line-height: 1.9;
+  color: #2c2c2c;
+  background-color: #faf9f5; /* 落ち着いた生成り色の背景 */
+}
+
+/* 教会名・メインタイトルは中央揃え */
+header {
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #d4d0c8;
+  margin-bottom: 40px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.6em;
+  color: #2e5339; /* 深い緑色のアクセント */
+  margin-bottom: 8px;
+}
+
+.en-name {
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 0;
+}
+
+/* 各セクションの余白と区切り */
+section {
+  margin-bottom: 45px;
+}
+
+/* セクション見出し（中央揃え＋上下に繊細な線） */
+h2 {
+  text-align: center;
+  font-size: 1.3em;
+  color: #2e5339;
+  border-top: 1px solid #d4d0c8;
+  border-bottom: 1px solid #d4d0c8;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+/* 説教の年別リンク（2026年 2025年 2024年）をボタン風に */
+.year-nav {
+  display: flex;
+  justify-content: center; /* ボタンを中央に並べる */
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.year-nav a {
+  display: inline-block;
+  padding: 8px 22px;
+  background-color: #ffffff;
+  color: #2e5339;
+  border: 1px solid #2e5339;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.year-nav a:hover {
+  background-color: #2e5339;
+  color: #ffffff;
+}
+
+/* お問い合わせフォームの入力欄を整える */
+form input, form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+form button {
+  display: block;
+  margin: 10px auto 0;
+  padding: 10px 35px;
+  background-color: #2e5339;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+/* フッター（コピーライト等）は中央揃え */
+footer {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #d4d0c8;
+  font-size: 0.85em;
+  color: #666;
+}
+
+/* --- 説教ページ（sermon-2026.html）用の追加スタイル --- */
+.sermon-item {
+  border-bottom: 1px solid #e0dcd3;
+  padding: 25px 0;
+}
+.sermon-date {
+  font-size: 0.85em;
+  color: #666;
+  margin: 0;
+}
+.sermon-title {
+  font-size: 1.2em;
+  color: #2e5339;
+  margin: 5px 0 12px;
+}
+.back-btn-wrap {
+  text-align: center;
+  margin: 30px 0;
+}
+.back-btn {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 1px solid #2e5339;
+  color: #2e5339;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* 三つ編みで四方を囲むフレーム（大ぶりサイズ版） */
+.celtic-braid-frame {
+  position: relative;
+  padding: 75px 68px; /* 大きな枠に合わせて内側の余白をゆとりある幅に */
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* 上下左右の三つ編み帯の配置（幅40pxで統一） */
+.braid-top {
+  position: absolute;
+  top: 10px;
+  left: 62px; /* 角の箱(52px+10px)のすぐ隣から開始 */
+  width: calc(100% - 124px);
+  height: 40px;
+}
+.braid-bottom {
+  position: absolute;
+  bottom: 10px;
+  left: 62px;
+  width: calc(100% - 124px);
+  height: 40px;
+}
+.braid-left {
+  position: absolute;
+  top: 62px;
+  left: 10px;
+  width: 40px;
+  height: calc(100% - 124px);
+}
+.braid-right {
+  position: absolute;
+  top: 62px;
+  right: 10px;
+  width: 40px;
+  height: calc(100% - 124px);
+}
+
+/* 四隅のケルトループ（52px × 52px で帯と1px単位で接続） */
+.braid-corner {
+  position: absolute;
+  width: 52px;
+  height: 52px;
+  z-index: 2;
+}
+.braid-corner.tl { top: 10px; left: 10px; }
+.braid-corner.tr { top: 10px; right: 10px; }
+.braid-corner.bl { bottom: 10px; left: 10px; }
+.braid-corner.br { bottom: 10px; right: 10px; }
+
+/* タイトル上のケルト十字 */
+.celtic-cross-wrap {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* スマホ画面での余白調整 */
+@media (max-width: 600px) {
+  .celtic-braid-frame {
+    padding: 68px 54px;
+  }
+}

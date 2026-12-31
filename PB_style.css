@@ -1,0 +1,14 @@
+body {
+  /* 1番目にGoogle Fontsを指定し、後ろに各OS用の明朝体を保険として並べる */
+  font-family: "Shippori Mincho", "游明朝", "Yu Mincho", "ヒラギノ明朝 ProN", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+}
+
+.note {
+    font-size: 15px;
+    font-weight: bold;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", Meiryo, sans-serif;
+}
+
+.rubric {
+    font-size: 13px;
+}
